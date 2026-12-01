@@ -1,0 +1,92 @@
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.site-footer {
+  background: var(--wt-bg-soft);
+  border-top: 1px solid var(--wt-border);
+  margin-top: var(--space-xl);
+}
+
+.footer-grid {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-xl) var(--space-lg);
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr 1.2fr;
+  gap: var(--space-lg);
+}
+
+.footer-brand img {
+  width: 180px;
+  margin-bottom: var(--space-sm);
+}
+.footer-brand h2 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--wt-purple);
+}
+
+.footer-address {
+  margin-top: var(--space-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.footer-address a,
+.footer-address span {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--wt-text-light);
+}
+.footer-address svg { width: 16px; height: 16px; flex-shrink: 0; fill: var(--wt-purple); margin-top: 2px; }
+
+.footer-col h3 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--wt-text);
+  margin-bottom: var(--space-sm);
+}
+
+.footer-link-card {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.footer-link-card svg { width: 20px; height: 20px; fill: #fff; }
+
+.footer-link-card--whatsapp { background: var(--wt-whatsapp); }
+.footer-link-card--instagram {
+  background: linear-gradient(45deg, var(--wt-instagram-start), var(--wt-instagram-mid), var(--wt-instagram-end));
+}
+.footer-link-card--map { background: var(--wt-purple); }
+
+.footer-copy h3,
+.footer-copy p {
+  font-size: 0.8rem;
+  color: var(--wt-text-light);
+}
+.footer-copy strong {
+  display: block;
+  color: var(--wt-text);
+  font-weight: 700;
+  margin-bottom: 0.15rem;
+}
+.footer-copy a { color: var(--wt-purple); font-weight: 600; }
+.footer-copy a:hover { text-decoration: underline; }
+
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .footer-grid { grid-template-columns: 1fr; }
+}

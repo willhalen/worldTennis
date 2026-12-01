@@ -1,0 +1,331 @@
+/* =========================================================
+   HERO / BANNERS
+   ========================================================= */
+
+.hero-banner {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  margin: 10px auto;
+}
+
+.hero-banner__viewport {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.hero-banner__track {
+  display: flex;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  transform: translateX(0);
+  transition: transform 600ms ease-in-out;
+  will-change: transform;
+}
+
+.hero-banner__item {
+  position: relative;
+
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: 100%;
+
+  margin: 0;
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   FIGURE
+   ========================================================= */
+
+.responsive-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  max-width: 100%;
+
+  margin: 0;
+  padding: 0;
+
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.responsive-banner picture {
+  display: block;
+
+  width: 100%;
+  max-width: 100%;
+
+  margin: 0;
+  padding: 0;
+}
+
+.responsive-banner img {
+  display: block;
+
+  width: 100%;
+  max-width: 100%;
+
+  height: auto;
+
+  margin: 0 auto;
+  padding: 0;
+
+  object-fit: contain;
+}
+
+
+/* SVG do banner */
+
+.responsive-banner > svg {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  max-width: 100%;
+
+  margin: 0;
+}
+
+
+/* =========================================================
+   SETAS
+   ========================================================= */
+
+.hero-banner__arrow {
+  position: absolute;
+
+  top: 50%;
+  transform: translateY(-50%);
+
+  z-index: 10;
+
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 0;
+  border-radius: 50%;
+
+  background: rgba(0, 0, 0, 0.45);
+  color: #ffffff;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.hero-banner__arrow:hover {
+  background: rgba(0, 0, 0, 0.70);
+}
+
+.hero-banner__arrow:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.hero-banner__arrow svg {
+  width: 12px;
+  height: 20px;
+  display: block;
+}
+
+.hero-banner__arrow--prev {
+  left: 20px;
+}
+
+.hero-banner__arrow--next {
+  right: 20px;
+}
+
+
+/* =========================================================
+   INDICADORES
+   ========================================================= */
+
+.hero-banner__dots {
+  position: absolute;
+
+  left: 50%;
+  bottom: 15px;
+
+  transform: translateX(-50%);
+
+  z-index: 10;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+}
+
+.hero-banner__dot {
+  width: 10px;
+  height: 10px;
+
+  padding: 0;
+
+  border: 0;
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.55);
+
+  cursor: pointer;
+
+  transition:
+    width 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.hero-banner__dot:hover {
+  background: #ffffff;
+}
+
+.hero-banner__dot.is-active {
+  width: 24px;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   TABLET
+   769px até 1024px
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+  .hero-banner__arrow {
+    width: 40px;
+    height: 40px;
+  }
+
+  .hero-banner__arrow--prev {
+    left: 14px;
+  }
+
+  .hero-banner__arrow--next {
+    right: 14px;
+  }
+
+  .hero-banner__arrow svg {
+    width: 10px;
+    height: 18px;
+  }
+
+  .hero-banner__dots {
+    bottom: 12px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   até 768px
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+  .hero-banner__arrow {
+    width: 34px;
+    height: 34px;
+  }
+
+  .hero-banner__arrow--prev {
+    left: 8px;
+  }
+
+  .hero-banner__arrow--next {
+    right: 8px;
+  }
+
+  .hero-banner__arrow svg {
+    width: 8px;
+    height: 15px;
+  }
+
+  .hero-banner__dots {
+    bottom: 8px;
+    gap: 6px;
+  }
+
+  .hero-banner__dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  .hero-banner__dot.is-active {
+    width: 20px;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE PEQUENO
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .hero-banner__arrow {
+    width: 30px;
+    height: 30px;
+  }
+
+  .hero-banner__arrow--prev {
+    left: 5px;
+  }
+
+  .hero-banner__arrow--next {
+    right: 5px;
+  }
+
+  .hero-banner__dots {
+    bottom: 6px;
+  }
+
+}
+
+
+/* =========================================================
+   ACESSIBILIDADE
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hero-banner__track {
+    transition: none;
+  }
+
+  .hero-banner__arrow,
+  .hero-banner__dot {
+    transition: none;
+  }
+
+}

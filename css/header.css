@@ -1,0 +1,241 @@
+/* ==========================================================================
+   HEADER
+   ========================================================================== */
+.site-header {
+  background: #333276;
+  border-bottom: 1px solid var(--wt-border);
+}
+
+.header-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-md) var(--space-lg);
+}
+
+.site-logo {
+  flex-shrink: 0;
+}
+.site-logo img {
+  width: 220px;
+  height: auto;
+}
+
+.header-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+
+.header-info__title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--wt-white);
+  text-transform: uppercase;
+}
+
+p.header-info__title {
+    font-size: 35px;
+    font-style: italic;
+}
+
+.header-info__store {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+  color: var(--wt-white);
+  letter-spacing: 0.5px;
+}
+
+/* Busca */
+.header-search {
+  flex: 1 1 260px;
+  max-width: 420px;
+}
+.header-search form {
+  position: relative;
+  display: flex;
+}
+.header-search input[type="search"] {
+  width: 100%;
+  padding: 0.65rem 2.75rem 0.65rem 1rem;
+  border: 1px solid var(--wt-border-strong);
+  border-radius: 999px;
+  color: var(--wt-purple);
+  background: var(--wt-bg-soft);
+}
+.header-search input[type="search"]::placeholder {
+  color: rgba(51, 50, 118, 0.4);
+}
+.header-search button {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header-search svg { width: 16px; height: 16px; fill: var(--wt-purple); }
+
+/* Contatos rápidos (topo direito) */
+.header-contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-lg);
+  width: 100%;
+  justify-content: center;
+  
+}
+.header-contacts a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--wt-white);
+}
+.header-contacts svg,
+.header-contacts .icon { width: 18px; height: 18px; fill: var(--wt-white); color: var(--wt-white); }
+.header-contacts a:hover { color: var(--wt-white); }
+
+/* Navegação principal */
+.main-nav {
+  background: var(--wt-purple);
+}
+.main-nav__list {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0 var(--space-lg);
+  width: 100%;
+  justify-content: center;
+}
+.main-nav__list > li {
+  position: relative;
+}
+.main-nav__list > li > a {
+  display: block;
+  padding: 0.9rem 1.1rem;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+}
+.main-nav__list > li > a:hover,
+.main-nav__list > li > a[aria-current="page"] {
+  background: rgba(255,255,255,0.12);
+}
+.main-nav__list .sub-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 180px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  z-index: 20;
+}
+.main-nav__list li:hover .sub-menu,
+.main-nav__list li:focus-within .sub-menu {
+  display: block;
+}
+.main-nav__list .sub-menu a {
+  display: block;
+  padding: 0.7rem 1.1rem;
+  color: var(--wt-text);
+  font-size: 0.8rem;
+}
+.main-nav__list .sub-menu a:hover {
+  background: var(--wt-bg-soft);
+  color: var(--wt-purple);
+}
+
+/* Sub-navegação (categorias por público) */
+.sub-nav {
+  background: #fff;
+  /* border-top: 1px solid var(--wt-border); */
+  border-bottom: 1px solid var(--wt-border);
+  background-color: #1f1e60;
+}
+.sub-nav__list {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-lg);
+  padding: 0.7rem var(--space-lg);
+}
+.sub-nav__list a {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  color: var(--wt-white);
+  text-transform: uppercase;
+}
+.sub-nav__list a:hover { text-decoration: underline; }
+
+/* Botão flutuante WhatsApp */
+.whatsapp-float {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--wt-whatsapp);
+  color: #fff;
+  padding: 0.65rem 1.1rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+.whatsapp-float svg { width: 20px; height: 20px; fill: #fff; }
+
+/* Menu mobile (hamburger) */
+.nav-toggle {
+  display: none;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+}
+.nav-toggle span,
+.nav-toggle span::before,
+.nav-toggle span::after {
+  content: "";
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--wt-purple);
+  position: relative;
+}
+.nav-toggle span::before { position: absolute; top: -7px; }
+.nav-toggle span::after { position: absolute; top: 7px; }
+
+@media (max-width: 900px) {
+  .header-contacts { display: none; }
+  .nav-toggle { display: flex; }
+  .main-nav__list,
+  .sub-nav__list {
+    display: none;
+    flex-direction: column;
+    padding: var(--space-sm) var(--space-md);
+  }
+  .main-nav__list.is-open,
+  .sub-nav__list.is-open { display: flex; }
+  .main-nav__list .sub-menu { position: static; box-shadow: none; }
+}

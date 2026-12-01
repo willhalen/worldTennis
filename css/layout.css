@@ -1,0 +1,286 @@
+/* ==========================================================================
+   LAYOUT GERAL / SEÇÕES
+   ========================================================================== */
+   
+   @font-face {
+     font-family: "Lato";
+     font-style: normal;
+     font-weight: 400;
+     font-display: swap;
+     src: url("../fonts/Lato-BoldItalic.woff2") format("woff2"),
+       url("../fonts/Lato-BoldItalic.woff") format("woff");
+      }
+      
+  @font-face {
+    font-family: "Lato";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("../fonts/Lato-BoldItalic.woff2") format("woff2"),
+    url("../fonts/Lato-BoldItalic.woff") format("woff");
+  }
+
+  body {
+    font-family: 'Lato', sans-serif;
+    color: var(--wt-text);
+    background: #fff;
+    line-height: 1.5;
+    font-weight: 400;
+  }
+      
+      
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+/* Faixa de benefícios */
+.benefits {
+  background: #fff;
+  border-bottom: 1px solid var(--wt-border);
+}
+.benefits__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-lg);
+  padding: var(--space-xl) var(--space-lg);
+  position: relative;
+  margin: 20px auto;
+  background-color: #f9f9f9;
+  border-radius: 18px;
+}
+.benefit {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  text-align: left;
+}
+.benefit__icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--wt-bg-soft);
+}
+.benefit__icon svg { width: 22px; height: 22px; fill: var(--wt-purple); }
+
+.benefit__icon {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+}
+
+.benefit__icon svg {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+.benefit__title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--wt-text);
+}
+.benefit__subtitle {
+  font-size: 0.8rem;
+  color: var(--wt-text-light);
+}
+
+/* Divisor com texto central ("Compre por marca", "Promoções"...) */
+.section-divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin: var(--space-xl) 0 var(--space-md);
+  padding: 0 var(--space-lg);
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+}
+.section-divider::before,
+.section-divider::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: var(--wt-border-strong);
+}
+.section-divider h2 {
+  white-space: nowrap;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--wt-purple);
+  text-transform:uppercase;
+}
+
+/* Carrossel com scroll horizontal controlado por setas (sem barra de rolagem visível) */
+.carousel-section {
+  padding: 0 0 var(--space-xl);
+}
+
+.carousel-wrapper {
+  position: relative;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.carousel-track {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+  scroll-snap-type: none;
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.brand-item {
+  flex: 0 0 121px;
+  width: 121px;
+  height: 81px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;                /* Chrome, Safari, Edge Chromium */
+}
+
+/* Setas de navegação do carrossel */
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #d0d0d0 !important;
+  /* border: 1px solid var(--wt-border-strong); 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);*/
+  color: var(--wt-purple);
+  transition: background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+.carousel-arrow svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+.carousel-arrow:hover {
+  background: var(--wt-purple);
+  color: #fff;
+  /* box-shadow: 0 6px 16px rgba(51, 50, 118, 0.35); */
+}
+.carousel-arrow:active { transform: translateY(-50%) scale(0.94); }
+.carousel-arrow:disabled {
+  opacity: 0.35;
+  cursor: default;
+  box-shadow: none;
+}
+.carousel-arrow:disabled:hover {
+  background: #fff;
+  color: var(--wt-purple);
+}
+
+.carousel-arrow--prev { left: -6px; }
+.carousel-arrow--next { right: -6px; }
+
+@media (max-width: 720px) {
+  .carousel-arrow { width: 36px; height: 36px; }
+  .carousel-arrow--prev { left: 2px; }
+  .carousel-arrow--next { right: 2px; }
+}
+
+/* Faixa de marcas */
+.brand-track {
+  align-items: center;
+}
+.brand-item {
+  flex: 0 0 121px;
+  scroll-snap-align: start;
+}
+.brand-item img {
+  width: 121px;
+  height: 81px;
+  object-fit: contain;
+  border: 1px solid var(--wt-border);
+  border-radius: var(--radius);
+}
+
+/* Sem-resultado (uso genérico) */
+.empty-note {
+  text-align: center;
+  color: var(--wt-text-light);
+  padding: var(--space-lg);
+}
+
+
+/**Carrosel***/
+
+.carousel-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+  position: relative;
+  max-width: 1170px;
+  margin: 20px auto;
+  border-radius: 18px;  
+}
+
+.carousel-track.brand-track {  
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 12px rgb(74 75 79 / 12%);
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.brand-item {
+  flex: 0 0 200px;
+
+  width: 200px;
+  height: 200px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  scroll-snap-align: start;
+}
+
+.brand-item img {
+  display: block;
+
+  width: 121px;
+  height: 81px;
+
+  object-fit: contain;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Produto - Catálogo World Tennis</title>
+    
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/products.css">
+    <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="header__logo">
+                <img src="images/logo.svg" alt="Catálogo World Tennis São Bernardo Plaza">
+            </a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Início</a></li>
+                    <li><a href="nossa-historia.html" class="nav__link">Nossa História</a></li>
+                    <li><a href="categoria.html" class="nav__link">Categorias</a></li>
+                    <li><a href="categoria.html?cat=promocoes" class="nav__link nav__link--badge">Promoções</a></li>
+                </ul>
+            </nav>
+            <a href="https://wa.me/5511969826030" class="btn-whatsapp-header" target="_blank">
+                <span>Atendimento WhatsApp</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb">
+            <a href="index.html">Início</a> / <a href="categoria.html">Produtos</a> / <span id="product-category">Detalhes</span>
+        </nav>
+
+        <!-- Detalhe do Produto -->
+        <section class="product-detail">
+            <div class="product-detail__gallery">
+                <img src="images/produto-indisponivel.svg" alt="Imagem do Produto" id="product-img">
+            </div>
+            <div class="product-detail__info">
+                <h1 id="product-name">Tênis Performance Corredor</h1>
+                <p class="product-detail__sku">Cód. Referência: WT-SBC-001</p>
+                <div class="product-detail__price" id="product-price">R$ 0,00</div>
+                
+                <p class="product-detail__description">
+                    Produto oficial disponível na unidade World Tennis São Bernardo Plaza Shopping.
+                    Consulte a disponibilidade de tamanhos e cores diretamente com nossos consultores de vendas via WhatsApp.
+                </p>
+
+                <div class="product-detail__sizes">
+                    <h4>Tamanhos Disponíveis:</h4>
+                    <div class="size-list">
+                        <button class="size-btn">38</button>
+                        <button class="size-btn">39</button>
+                        <button class="size-btn">40</button>
+                        <button class="size-btn">41</button>
+                        <button class="size-btn">42</button>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/5511969826030?text=Ol%C3%A1,%20gostaria%20de%20consultar%20a%20disponibilidade%20deste%20produto!" id="whatsapp-redirect" class="btn btn--card" target="_blank" style="font-size: 1.1rem; padding: 1rem;">
+                    📲 Comprar / Consultar no WhatsApp
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__col">
+                <img src="images/logo.svg" alt="World Tennis" class="footer__logo">
+                <p>Atendimento exclusivo da loja São Bernardo Plaza Shopping.</p>
+            </div>
+            <div class="footer__col">
+                <h4>Contato</h4>
+                <p>📱 WhatsApp: (11) 96982-6030</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

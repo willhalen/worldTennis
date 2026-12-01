@@ -1,0 +1,373 @@
+.product-page {
+  padding-top: 24px;
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 35px;
+  color: #777;
+  font-size: 14px;
+}
+
+.product {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(340px, .85fr);
+  gap: 60px;
+  align-items: start;
+}
+
+.gallery-main .image-placeholder {
+  min-height: 560px;
+}
+
+.gallery-thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.thumb {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 12px 5px;
+  cursor: pointer;
+}
+
+.thumb.active {
+  border-color: #111;
+}
+
+.product-brand {
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+
+.product-info h1 {
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.08;
+  margin: 0 0 12px;
+}
+
+.product-code {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.rating {
+  margin: 22px 0;
+}
+
+.price {
+  margin: 25px 0;
+}
+
+.price-current {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.variation h2 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.options button {
+  min-width: 50px;
+  padding: 11px;
+  background: #fff;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.options button:hover,
+.options button.selected {
+  border-color: #111;
+  background: #111;
+  color: #fff;
+}
+
+.buy-button,
+.contact-button {
+  width: 100%;
+  margin-top: 16px;
+  padding: 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.buy-button {
+  border: 1px solid #111;
+  background: #111;
+  color: #fff;
+}
+
+.contact-button {
+  border: 1px solid #111;
+  background: #fff;
+  color: #111;
+}
+
+.description {
+  margin-top: 80px;
+  padding-top: 35px;
+  border-top: 1px solid var(--border);
+}
+
+.description h2,
+.related h2 {
+  font-size: 26px;
+}
+
+.related {
+  margin-top: 60px;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.related-card {
+  border: 1px solid var(--border);
+  padding: 12px;
+}
+
+/* =========================================
+   GALERIA
+========================================= */
+
+.gallery {
+  width: 100%;
+}
+
+
+/* =========================================
+   IMAGEM PRINCIPAL
+========================================= */
+
+.gallery-main {
+  width: 100%;
+}
+
+.product-image-zoom {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  cursor: zoom-in;
+  background: #f7f7f7;
+}
+
+.main-product-image {
+  width: 100%;
+  height: 560px;
+
+  object-fit: cover;
+
+  display: block;
+
+  transform: scale(1);
+
+  transform-origin: center center;
+
+  transition: transform 0.15s ease-out;
+}
+
+
+/* =========================================
+   ZOOM
+========================================= */
+
+.product-image-zoom:hover .main-product-image {
+
+  transform: scale(2);
+
+}
+
+
+/* =========================================
+   MINIATURAS
+========================================= */
+
+.gallery-thumbs {
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 10px;
+
+  margin-top: 12px;
+
+}
+
+
+.thumb {
+
+  padding: 0;
+
+  border: 1px solid #ddd;
+
+  background: #fff;
+
+  cursor: pointer;
+
+  overflow: hidden;
+
+  transition:
+    border-color 0.2s ease;
+
+}
+
+
+.thumb img {
+
+  width: 100%;
+
+  height: 100px;
+
+  object-fit: cover;
+
+  display: block;
+
+}
+
+
+.thumb:hover {
+
+  border-color: #111;
+
+}
+
+
+.thumb.active {
+
+  border: 2px solid #111;
+
+}
+
+
+/* =========================================
+   TAMANHOS
+========================================= */
+
+.options {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+}
+
+
+.options button {
+
+  min-width: 50px;
+
+  padding: 11px;
+
+  background: #fff;
+
+  border: 1px solid #ccc;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+
+}
+
+
+.options button:hover {
+
+  border-color: #111;
+
+}
+
+
+.options button.selected {
+
+  background: #111;
+
+  color: #fff;
+
+  border-color: #111;
+
+}
+
+
+/* =========================================
+   RESPONSIVO
+========================================= */
+
+@media (max-width: 800px) {
+
+  .main-product-image {
+
+    height: 400px;
+
+  }
+
+
+  .gallery-thumbs {
+
+    grid-template-columns:
+      repeat(4, 1fr);
+
+  }
+
+
+  .thumb img {
+
+    height: 75px;
+
+  }
+
+}
+
+.related-card .image-placeholder {
+  min-height: 260px;
+}
+
+@media (max-width: 800px) {
+  .main-nav {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+    border: 0;
+    background: transparent;
+    font-size: 24px;
+  }
+
+  .product {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .gallery-main .image-placeholder {
+    min-height: 400px;
+  }
+
+  .related-grid {
+    grid-template-columns: 1fr;
+  }
+}

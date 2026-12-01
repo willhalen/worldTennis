@@ -1,0 +1,35 @@
+/* ==========================================================================
+   VARIÁVEIS GLOBAIS — Catálogo WT São Bernardo Plaza
+   Paleta extraída do site original (roxo institucional #333276)
+   ========================================================================== */
+:root {
+  /* Cores da marca */
+  --wt-purple: #333276;
+  --wt-purple-dark: #242356;
+  --wt-white: #fff;
+  --wt-text: #242424;
+  --wt-text-light: #5b5b5b;
+  --wt-border: #F0F0F0;
+  --wt-border-strong: #1f1e60;
+  --wt-bg: #ffffff;
+  --wt-bg-soft: #F7F7F9;
+  --wt-whatsapp: #25D366;
+  --wt-instagram-start: #833ab4;
+  --wt-instagram-mid: #fd1d1d;
+  --wt-instagram-end: #fcb045;
+  --wt-price: #333276;
+
+  /* Tipografia */
+  --font-base: "Lato", Arial, Helvetica, sans-serif;
+
+  /* Espaçamentos */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1.25rem;
+  --space-lg: 2rem;
+  --space-xl: 3.5rem;
+
+  /* Layout */
+  --container-max: 1200px;
+  --radius: 4px;
+}

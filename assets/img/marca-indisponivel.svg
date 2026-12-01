@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121 81" role="img" aria-label="Logo indisponível">
+  <rect width="121" height="81" fill="#F7F7F9"/>
+  <rect x="0.5" y="0.5" width="120" height="80" fill="none" stroke="#e2e2e6"/>
+  <g fill="none" stroke="#b7b7c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="24" y="26" width="73" height="40" rx="4"/>
+    <circle cx="42" cy="42" r="7"/>
+    <path d="M24 60 L50 40 L66 52 L80 42 L97 60"/>
+  </g>
+  <text x="60.5" y="74" text-anchor="middle" font-family="Roboto, Arial, sans-serif" font-size="8" fill="#8a8a94">logo indisponível</text>
+</svg>
